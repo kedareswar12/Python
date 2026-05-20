@@ -1,3 +1,6 @@
+import sys
+
+
 Spice_mix = set()
 
 Spice_mix.add("Chillies")
@@ -12,3 +15,5 @@ print(id(Spice_mix))
 
 
 #  both the address are same because they are keep on adding into the same varible pointing value 
+
+print(sys.float_info)
